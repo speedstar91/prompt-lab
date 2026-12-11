@@ -1,0 +1,5 @@
+
+=== USER ===
+Classify this customer email. Give the category (billing, technical, account or other), the priority (P1, P2 or P3) and whether a human needs to look at it, as JSON with the keys category, priority and needs_human.
+
+{email}

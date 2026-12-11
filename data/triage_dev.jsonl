@@ -1,0 +1,12 @@
+{"id": "d1", "email": "The whole platform is down for us: every page returns a 503 error since 9 am and we have a client demo at noon. Please help urgently.", "category": "technical", "priority": "P1", "needs_human": true}
+{"id": "d2", "email": "I was charged twice for my March subscription (two charges of $49 on 3 March). Could you refund one of them?", "category": "billing", "priority": "P2", "needs_human": false}
+{"id": "d3", "email": "How do I change the email address linked to my account? I couldn't find the option in settings.", "category": "account", "priority": "P3", "needs_human": false}
+{"id": "d4", "email": "It would be great if you added a dark mode to the mobile app. Love the product otherwise!", "category": "other", "priority": "P3", "needs_human": false}
+{"id": "d5", "email": "I think someone else logged into my account. I see sessions from a country I have never been to and my API keys were rotated. I'm worried my data has been exposed.", "category": "account", "priority": "P1", "needs_human": true}
+{"id": "d6", "email": "Your invoice for October shows 15 seats but we only have 10. Please correct it before our finance team closes the books on Friday.", "category": "billing", "priority": "P2", "needs_human": false}
+{"id": "d7", "email": "The CSV export has been timing out for large reports since yesterday. Smaller reports still work. Is there a workaround?", "category": "technical", "priority": "P2", "needs_human": false}
+{"id": "d8", "email": "If this duplicate charge is not reversed within 48 hours, I will be contacting my lawyer and filing a chargeback.", "category": "billing", "priority": "P2", "needs_human": true}
+{"id": "d9", "email": "Do you offer a student discount? I am planning to sign up next month.", "category": "billing", "priority": "P3", "needs_human": false}
+{"id": "d10", "email": "I forgot my password and the reset email never arrives. I have tried three times and checked spam.", "category": "account", "priority": "P2", "needs_human": false}
+{"id": "d11", "email": "Our API integration returns 429 errors on about 5% of calls since the last release. Retries mostly succeed.", "category": "technical", "priority": "P2", "needs_human": false}
+{"id": "d12", "email": "Please cancel my subscription effective the end of this month and confirm by email.", "category": "account", "priority": "P3", "needs_human": false}

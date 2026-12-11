@@ -1,0 +1,8 @@
+{"id": "h1", "email": "The mobile app crashes on launch for every user in our organisation after today's update. Nobody can use it.", "category": "technical", "priority": "P1", "needs_human": true}
+{"id": "h2", "email": "There is a $199 charge on my card from your company but I cancelled in January. Please refund it.", "category": "billing", "priority": "P2", "needs_human": false}
+{"id": "h3", "email": "How do I add a new team member and give them read-only access?", "category": "account", "priority": "P3", "needs_human": false}
+{"id": "h4", "email": "We would like to explore a reseller partnership. Who should I speak to?", "category": "other", "priority": "P3", "needs_human": false}
+{"id": "h5", "email": "I have been waiting three weeks for an answer about my refund and I am now reporting this to the consumer court.", "category": "billing", "priority": "P2", "needs_human": true}
+{"id": "h6", "email": "The search bar returns no results for any query in our workspace since this morning. Everything else works.", "category": "technical", "priority": "P2", "needs_human": false}
+{"id": "h7", "email": "Thanks for the great support yesterday, the team was fantastic.", "category": "other", "priority": "P3", "needs_human": false}
+{"id": "h8", "email": "We believe our admin credentials were leaked in a public repository. Please lock the account and tell us what to do.", "category": "account", "priority": "P1", "needs_human": true}

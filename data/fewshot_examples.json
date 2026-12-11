@@ -1,0 +1,70 @@
+{
+ "balanced": [
+  {
+   "email": "I changed phones and now the two-factor codes are rejected, so I cannot log in.",
+   "answer": {
+    "category": "account",
+    "priority": "P2",
+    "needs_human": false
+   }
+  },
+  {
+   "email": "The invoice PDF shows the wrong company name.",
+   "answer": {
+    "category": "billing",
+    "priority": "P3",
+    "needs_human": false
+   }
+  },
+  {
+   "email": "Our entire site is returning 502 errors for all users and we are losing orders right now.",
+   "answer": {
+    "category": "technical",
+    "priority": "P1",
+    "needs_human": true
+   }
+  },
+  {
+   "email": "Suggestion: please add a Slack integration.",
+   "answer": {
+    "category": "other",
+    "priority": "P3",
+    "needs_human": false
+   }
+  }
+ ],
+ "biased_all_billing": [
+  {
+   "email": "I was charged twice last month, please refund.",
+   "answer": {
+    "category": "billing",
+    "priority": "P2",
+    "needs_human": false
+   }
+  },
+  {
+   "email": "My invoice total looks wrong.",
+   "answer": {
+    "category": "billing",
+    "priority": "P2",
+    "needs_human": false
+   }
+  },
+  {
+   "email": "Why did my card get charged today?",
+   "answer": {
+    "category": "billing",
+    "priority": "P2",
+    "needs_human": false
+   }
+  },
+  {
+   "email": "Please check the amount on my receipt.",
+   "answer": {
+    "category": "billing",
+    "priority": "P2",
+    "needs_human": false
+   }
+  }
+ ]
+}

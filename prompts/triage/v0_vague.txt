@@ -1,0 +1,5 @@
+
+=== USER ===
+Classify this customer email and tell me how urgent it is.
+
+{email}
